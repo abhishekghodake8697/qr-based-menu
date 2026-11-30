@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1b4332;
+  --primary-foreground: #fbf8f1;
+  --secondary: #f3ede0;
+  --secondary-foreground: #1b4332;
+  --tertiary: #c88a2b;
+  --tertiary-foreground: #ffffff;
+  --background: #fbf8f1;
+  --foreground: #17231c;
+  --muted: #5c6b61;
+  --muted-foreground: #6b7b70;
+  --card: #ffffff;
+  --border: #e5dec9;
+  --veg: #16803c;
+  --danger: #b43c3c;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(229, 222, 201, 0.45) 25%,
+    rgba(243, 237, 224, 0.85) 50%,
+    rgba(229, 222, 201, 0.45) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+    size: auto;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #17231c !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-standee {
+    box-shadow: none !important;
+    border: 2px solid #1b4332 !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin: 0 auto !important;
+  }
+}

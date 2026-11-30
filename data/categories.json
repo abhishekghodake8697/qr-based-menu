@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "id": "starters", "name": "Starters", "sortOrder": 1 },
+    { "id": "chinese", "name": "Chinese", "sortOrder": 2 },
+    { "id": "south-indian", "name": "South Indian", "sortOrder": 3 },
+    { "id": "main-course", "name": "Main Course", "sortOrder": 4 },
+    { "id": "punjabi", "name": "Punjabi", "sortOrder": 5 },
+    { "id": "rice-biryani", "name": "Rice & Biryani", "sortOrder": 6 },
+    { "id": "breads", "name": "Breads", "sortOrder": 7 },
+    { "id": "beverages", "name": "Beverages", "sortOrder": 8 },
+    { "id": "desserts", "name": "Desserts", "sortOrder": 9 },
+    { "id": "special-items", "name": "Special Items", "sortOrder": 10 }
+  ]
+}
