@@ -64,11 +64,11 @@
       "categoryId": "main-course",
       "type": "veg",
       "isBestseller": false,
-      "isAvailable": false,
+      "isAvailable": true,
       "isEnabled": true,
       "image": "/food/veg-kolhapuri.jpg",
       "createdAt": "2026-11-25T10:20:00.000Z",
-      "updatedAt": "2026-11-29T18:30:00.000Z"
+      "updatedAt": "2026-12-01T06:30:20.555Z"
     },
     {
       "id": "item-006",
