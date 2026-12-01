@@ -107,10 +107,10 @@
       "type": "veg",
       "isBestseller": true,
       "isAvailable": true,
-      "isEnabled": false,
+      "isEnabled": true,
       "image": "/food/veg-biryani.jpg",
       "createdAt": "2026-11-25T10:35:00.000Z",
-      "updatedAt": "2026-12-01T13:01:15.688Z"
+      "updatedAt": "2026-12-01T13:01:19.067Z"
     },
     {
       "id": "item-009",
