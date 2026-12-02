@@ -38,7 +38,7 @@ export function CategoryTabs({
   }, [activeCategoryId]);
 
   return (
-    <div className="sticky top-0 z-30 border-b border-[var(--border)] bg-[#FBF8F1]/95 backdrop-blur-md">
+    <div className="sticky top-0 z-30 border-b border-[var(--border)] bg-[#FCF8F2]/95 backdrop-blur-md">
       <div className="mx-auto max-w-5xl px-4 pt-3 pb-2.5 sm:px-6">
         {/* Search & Bestseller quick filter bar */}
         <div className="flex items-center gap-2 pb-2.5">

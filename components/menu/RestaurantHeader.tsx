@@ -4,14 +4,14 @@ import React from "react";
 import { motion } from "framer-motion";
 import {
   Clock,
+  Coffee,
   Instagram,
-  Leaf,
   MapPin,
   MessageCircle,
   Phone,
 } from "lucide-react";
 import type { RestaurantInfo } from "@/types";
-import { TathastuBrandMark } from "@/components/ui/TathastuBrandMark";
+import { BrandMark } from "@/components/ui/BrandMark";
 import { VegIndicator } from "@/components/ui/VegIndicator";
 
 interface RestaurantHeaderProps {
@@ -32,14 +32,14 @@ export function RestaurantHeader({ restaurant }: RestaurantHeaderProps) {
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.45, ease: "easeOut" }}
-      className="relative overflow-hidden border-b border-[var(--border)] bg-gradient-to-b from-[#F4EFE2] via-[#FBF8F1] to-[#FBF8F1]"
+      className="relative overflow-hidden border-b border-[var(--border)] bg-gradient-to-b from-[#F3E7D6] via-[#FCF8F2] to-[#FCF8F2]"
     >
-      {/* Subtle botanical top border accent */}
+      {/* Subtle spiced-espresso & saffron border accent */}
       <div className="h-1.5 w-full bg-gradient-to-r from-primary via-tertiary to-primary" />
 
       <div className="mx-auto max-w-5xl px-4 pt-7 pb-6 sm:px-6 sm:pt-10 sm:pb-8">
         <div className="flex flex-col items-center text-center">
-          <TathastuBrandMark
+          <BrandMark
             logo={restaurant.logo}
             name={restaurant.name}
             size="lg"
@@ -49,9 +49,9 @@ export function RestaurantHeader({ restaurant }: RestaurantHeaderProps) {
           <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white/90 px-3.5 py-1 shadow-sm">
             <VegIndicator showLabel={false} size="sm" />
             <span className="text-[11px] font-semibold tracking-[0.14em] text-primary uppercase">
-              100% Pure Vegetarian Kitchen
+              Punjabi Kitchen &amp; Cozy Cafe
             </span>
-            <Leaf className="h-3.5 w-3.5 text-primary/70" />
+            <Coffee className="h-3.5 w-3.5 text-tertiary" />
           </div>
 
           <h1 className="mt-3 font-serif text-3xl font-bold tracking-tight text-primary sm:text-4xl md:text-5xl">

@@ -88,7 +88,7 @@ function buildHeaders(token: string, accept = "application/vnd.github+json"): Re
     Authorization: `Bearer ${token}`,
     Accept: accept,
     "X-GitHub-Api-Version": "2022-11-28",
-    "User-Agent": "Tathastu-Pure-Veg-Digital-Menu",
+    "User-Agent": "Punjabis-Kitchen-Cafe-Digital-Menu",
   };
 }
 

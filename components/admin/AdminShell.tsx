@@ -18,7 +18,7 @@ import {
   X,
 } from "lucide-react";
 import type { GitHubConfigStatus, RestaurantInfo } from "@/types";
-import { TathastuBrandMark } from "@/components/ui/TathastuBrandMark";
+import { BrandMark } from "@/components/ui/BrandMark";
 
 const NAV_ITEMS = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard, exact: true },
@@ -94,7 +94,7 @@ export function AdminShell({
       {/* Desktop Sidebar */}
       <aside className="no-print hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-64 lg:shrink-0 lg:flex-col lg:bg-primary lg:text-primary-foreground">
         <div className="flex items-center gap-3 border-b border-white/10 px-5 py-5">
-          <TathastuBrandMark
+          <BrandMark
             logo={restaurant.logo}
             name={restaurant.name}
             size="sm"
@@ -141,7 +141,7 @@ export function AdminShell({
       {/* Mobile Top Header */}
       <header className="no-print sticky top-0 z-30 flex items-center justify-between border-b border-[var(--border)] bg-primary px-4 py-3 text-white lg:hidden">
         <div className="flex items-center gap-2.5">
-          <TathastuBrandMark
+          <BrandMark
             logo={restaurant.logo}
             name={restaurant.name}
             size="sm"

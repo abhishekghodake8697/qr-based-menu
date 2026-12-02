@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import { AlertCircle, Eye, EyeOff, Lock, LogIn, ShieldCheck } from "lucide-react";
-import { TathastuBrandMark } from "@/components/ui/TathastuBrandMark";
+import { BrandMark } from "@/components/ui/BrandMark";
 
 export default function AdminLoginPage() {
   const searchParams = useSearchParams();
@@ -58,7 +58,7 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-[#EFE8D8] via-background to-background px-4 py-10">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-[#EFE2CF] via-background to-background px-4 py-10">
       <motion.div
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
@@ -69,9 +69,9 @@ export default function AdminLoginPage() {
 
         <div className="p-6 sm:p-8">
           <div className="flex flex-col items-center text-center">
-            <TathastuBrandMark
+            <BrandMark
               logo="/restaurant/logo.png"
-              name="Tathastu - Pure Veg"
+              name="Punjabi's Kitchen and Cafe"
               size="md"
             />
             <span className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-secondary px-3 py-1 text-[11px] font-semibold tracking-wider text-primary uppercase">
@@ -79,7 +79,7 @@ export default function AdminLoginPage() {
               Restaurant Owner Portal
             </span>
             <h1 className="mt-3 font-serif text-2xl font-bold text-primary sm:text-3xl">
-              Tathastu - Pure Veg
+              Punjabi&apos;s Kitchen and Cafe
             </h1>
             <p className="mt-1 text-sm text-muted">
               Sign in to manage dishes, categories, photos, and table QR codes.

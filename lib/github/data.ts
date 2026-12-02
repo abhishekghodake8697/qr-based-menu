@@ -27,21 +27,21 @@ export const REPO_PATHS = {
 } as const;
 
 export const CACHE_TAGS = {
-  menu: "tathastu-menu",
-  categories: "tathastu-categories",
-  restaurant: "tathastu-restaurant",
+  menu: "pkc-menu",
+  categories: "pkc-categories",
+  restaurant: "pkc-restaurant",
 } as const;
 
 const DEFAULT_RESTAURANT: RestaurantInfo = {
-  name: "Tathastu - Pure Veg",
+  name: "Punjabi's Kitchen and Cafe",
   description:
-    "Rooted in tradition, crafted with seasonal purity — an authentic pure vegetarian dining experience.",
+    "Where bold Punjabi flavors meet cozy cafe warmth — steaming masala chai, freshly brewed coffee, stone-baked pizzas, loaded burgers, and authentic North Indian classics.",
   logo: "/restaurant/logo.png",
   address: "",
-  phone: "",
-  whatsapp: "",
-  openingTime: "11:00 AM",
-  closingTime: "11:00 PM",
+  phone: "9422340080",
+  whatsapp: "+91 9422340080",
+  openingTime: "10:00 AM",
+  closingTime: "11:30 PM",
   googleMapsUrl: "",
   instagramUrl: "",
 };
@@ -160,19 +160,19 @@ export async function getRestaurantDirect(): Promise<{
 
 const getCachedMenu = unstable_cache(
   async () => getMenuDirect(),
-  ["tathastu-menu-cache"],
+  ["pkc-menu-cache"],
   { revalidate: 30, tags: [CACHE_TAGS.menu] }
 );
 
 const getCachedCategories = unstable_cache(
   async () => getCategoriesDirect(),
-  ["tathastu-categories-cache"],
+  ["pkc-categories-cache"],
   { revalidate: 30, tags: [CACHE_TAGS.categories] }
 );
 
 const getCachedRestaurant = unstable_cache(
   async () => getRestaurantDirect(),
-  ["tathastu-restaurant-cache"],
+  ["pkc-restaurant-cache"],
   { revalidate: 30, tags: [CACHE_TAGS.restaurant] }
 );
 

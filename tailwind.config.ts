@@ -37,8 +37,8 @@ const config: Config = {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        soft: "0 6px 24px -8px rgba(27, 67, 50, 0.09)",
-        elevated: "0 14px 36px -12px rgba(27, 67, 50, 0.14)",
+        soft: "0 6px 24px -8px rgba(74, 30, 25, 0.1)",
+        elevated: "0 14px 36px -12px rgba(74, 30, 25, 0.16)",
       },
     },
   },

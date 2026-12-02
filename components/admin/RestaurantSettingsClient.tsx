@@ -97,7 +97,7 @@ export function RestaurantSettingsClient({
           value={form.logo}
           onChange={(path) => updateField("logo", path)}
           folder="restaurant"
-          itemName={form.name || "tathastu-logo"}
+          itemName={form.name || "punjabis-kitchen-logo"}
           onUploadingChange={setUploadingLogo}
         />
 

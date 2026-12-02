@@ -1,4 +1,4 @@
-# Tathastu - Pure Veg | QR Digital Restaurant Menu
+# Punjabi's Kitchen and Cafe | QR Digital Restaurant Menu
 
 A modern, mobile-first QR-based digital restaurant menu and owner admin console built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **GitHub REST API** storage — with **zero external databases**.
 
@@ -6,7 +6,7 @@ A modern, mobile-first QR-based digital restaurant menu and owner admin console 
 
 ## Key Features
 
-- **Customer Digital Menu (`/menu`)**: Mobile-first Pure Veg menu featuring restaurant branding, horizontal scrollable category tabs with smooth scroll-spy, live search, bestseller filter, FSSAI Veg indicator, Out-of-Stock visibility, and Framer Motion transitions.
+- **Customer Digital Menu (`/menu`)**: Mobile-first restaurant & cafe menu featuring **Punjabi's Kitchen and Cafe** branding, horizontal scrollable category tabs with smooth scroll-spy, live search, bestseller filter, Veg indicator, Out-of-Stock visibility, and Framer Motion transitions.
 - **Protected Admin Portal (`/admin/login`, `/admin`)**: Environment-backed owner authentication with HTTP-only signed sessions and server-side route protection.
 - **Full Menu & Photo Management (`/admin/menu`)**: Create, edit, delete, toggle availability (`Available` / `Out of Stock`), toggle visibility, spotlight `Bestsellers`, and upload `.jpg`, `.jpeg`, or `.png` dish photos directly to GitHub.
 - **Dynamic Category Management (`/admin/categories`)**: Add, rename, delete (with safe item reassignment), and reorder categories.
@@ -39,13 +39,13 @@ npm install
 
 ## 3. Creating GitHub Repository
 
-1. Sign in to GitHub and create a new repository (for example, `tathastu-pure-veg-menu`). It can be **Public** or **Private** — uploaded images are proxied securely on the server through `/api/media/...` so private repositories work too.
+1. Sign in to GitHub and create a new repository (for example, `punjabis-kitchen-cafe-menu`). It can be **Public** or **Private** — uploaded images are proxied securely on the server through `/api/media/...` so private repositories work too.
 2. Push this project (including the `data/` and `public/` starter folders) to your repository's `main` branch:
 
 ```bash
 git init
 git add .
-git commit -m "feat: initial Tathastu Pure Veg digital menu"
+git commit -m "feat: initial Punjabi's Kitchen and Cafe digital menu"
 git branch -M main
 git remote add origin https://github.com/<your-username>/<your-repo>.git
 git push -u origin main
@@ -89,13 +89,13 @@ Fill in all values in `.env.local`:
 ```env
 GITHUB_TOKEN=github_pat_your_token_here
 GITHUB_OWNER=your-github-username-or-org
-GITHUB_REPO=tathastu-pure-veg-menu
+GITHUB_REPO=punjabis-kitchen-cafe-menu
 GITHUB_BRANCH=main
 
 ADMIN_USERNAME=owner
 ADMIN_PASSWORD=choose-a-strong-password
 
-# Optional locally; recommended in production (e.g. https://menu.tathastu.in)
+# Optional locally; recommended in production (e.g. https://menu.punjabiskitchen.in)
 NEXT_PUBLIC_APP_URL=
 ```
 
@@ -129,7 +129,7 @@ npm run dev
 1. Import your GitHub repository in the **Vercel Dashboard**.
 2. Add all environment variables (`GITHUB_TOKEN`, `GITHUB_OWNER`, `GITHUB_REPO`, `GITHUB_BRANCH`, `ADMIN_USERNAME`, `ADMIN_PASSWORD`, and optionally `NEXT_PUBLIC_APP_URL`) under **Project Settings → Environment Variables**.
 3. Deploy. Vercel automatically builds Next.js App Router, API routes, and middleware.
-4. Once deployed, set `NEXT_PUBLIC_APP_URL` to your production domain (for example `https://tathastu-menu.vercel.app`) or leave it blank to use the active deployment domain dynamically.
+4. Once deployed, set `NEXT_PUBLIC_APP_URL` to your production domain (for example `https://punjabis-kitchen-cafe.vercel.app`) or leave it blank to use the active deployment domain dynamically.
 
 ---
 
@@ -156,7 +156,7 @@ After signing in to `/admin`:
 1. Open **Admin → Menu Items** (`/admin/menu`).
 2. Tap **Add Food Item**.
 3. Fill in **Food Name**, **Price (₹)**, **Category**, and **Description**.
-4. **Food Type** defaults to **Veg** (100% Pure Vegetarian).
+4. **Food Type** defaults to **Veg**.
 5. Choose **Bestseller** (`Yes`/`No`), **Availability** (`Available`/`Out`), and **Visible on Customer Menu**.
 6. Upload a dish photo and tap **Add Dish**.
 7. To quickly mark an item **Out of Stock** or **Bestseller** during busy service hours, tap the quick status pills right on the dish card from your phone or desktop.
@@ -194,8 +194,8 @@ After signing in to `/admin`:
 
 From **Admin → QR Code**:
 
-- Click **Download PNG** to save a high-resolution `1200×1200` `tathastu-pure-veg-menu-qr.png` image for graphic designers or social posts.
-- Click **Download SVG** to save a crisp, infinitely scalable `tathastu-pure-veg-menu-qr.svg` vector file for professional printing.
+- Click **Download PNG** to save a high-resolution `1200×1200` `punjabis-kitchen-cafe-menu-qr.png` image for graphic designers or social posts.
+- Click **Download SVG** to save a crisp, infinitely scalable `punjabis-kitchen-cafe-menu-qr.svg` vector file for professional printing.
 
 ---
 
@@ -203,6 +203,6 @@ From **Admin → QR Code**:
 
 From **Admin → QR Code**:
 
-1. Review the live branded standee preview (**Tathastu - Pure Veg**, Pure Veg badge, **Scan to View Our Menu**, and high-contrast QR code).
+1. Review the live branded standee preview (**Punjabi's Kitchen and Cafe**, **Scan to View Our Menu**, and high-contrast QR code).
 2. Click **Print QR Code Standee**.
 3. The print stylesheet automatically hides admin sidebars and controls, formatting a clean table tent / counter card ready for printing or saving as PDF.

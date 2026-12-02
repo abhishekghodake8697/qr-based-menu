@@ -218,8 +218,8 @@ export function CustomerMenuShell({
             <span>{restaurant.name}</span>
           </div>
           <p className="mt-1.5 text-xs text-muted">
-            100% Pure Vegetarian • Freshly Prepared to Order • Prices exclude
-            applicable taxes unless noted
+            Freshly Brewed &amp; Tandoor-Baked Daily • Prices exclude applicable
+            taxes unless noted
           </p>
         </div>
       </footer>
@@ -270,7 +270,7 @@ export function CustomerMenuShell({
               exit={{ opacity: 0, y: 24 }}
               transition={{ duration: 0.22 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-md overflow-hidden rounded-3xl border border-[var(--border)] bg-[#FBF8F1] shadow-elevated"
+              className="w-full max-w-md overflow-hidden rounded-3xl border border-[var(--border)] bg-[#FCF8F2] shadow-elevated"
             >
               <div className="flex items-center justify-between border-b border-[var(--border)] px-5 py-4">
                 <div>

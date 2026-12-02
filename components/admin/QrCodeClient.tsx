@@ -11,7 +11,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import type { RestaurantInfo } from "@/types";
-import { TathastuBrandMark } from "@/components/ui/TathastuBrandMark";
+import { BrandMark } from "@/components/ui/BrandMark";
 import { VegIndicator } from "@/components/ui/VegIndicator";
 import { useToast } from "@/components/ui/ToastProvider";
 
@@ -52,7 +52,7 @@ export function QrCodeClient({ restaurant, serverOrigin }: QrCodeClientProps) {
             errorCorrectionLevel: "H",
             margin: 2,
             color: {
-              dark: "#1B4332",
+              dark: "#4A1E19",
               light: "#FFFFFF",
             },
           }),
@@ -61,7 +61,7 @@ export function QrCodeClient({ restaurant, serverOrigin }: QrCodeClientProps) {
             width: 1200,
             margin: 3,
             color: {
-              dark: "#1B4332",
+              dark: "#4A1E19",
               light: "#FFFFFF",
             },
           }),
@@ -85,7 +85,7 @@ export function QrCodeClient({ restaurant, serverOrigin }: QrCodeClientProps) {
     if (!pngDataUrl) return;
     const link = document.createElement("a");
     link.href = pngDataUrl;
-    link.download = "tathastu-pure-veg-menu-qr.png";
+    link.download = "punjabis-kitchen-cafe-menu-qr.png";
     link.click();
     toast({ title: "Downloaded high-res PNG QR", variant: "success" });
   };
@@ -98,7 +98,7 @@ export function QrCodeClient({ restaurant, serverOrigin }: QrCodeClientProps) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "tathastu-pure-veg-menu-qr.svg";
+    link.download = "punjabis-kitchen-cafe-menu-qr.svg";
     link.click();
     URL.revokeObjectURL(url);
     toast({ title: "Downloaded vector SVG QR", variant: "success" });
@@ -246,11 +246,11 @@ export function QrCodeClient({ restaurant, serverOrigin }: QrCodeClientProps) {
 
         {/* Printable Standee Preview */}
         <div className="flex justify-center lg:col-span-7">
-          <div className="print-standee w-full max-w-md overflow-hidden rounded-[2rem] border-2 border-primary bg-[#FBF8F1] shadow-elevated">
+          <div className="print-standee w-full max-w-md overflow-hidden rounded-[2rem] border-2 border-primary bg-[#FCF8F2] shadow-elevated">
             <div className="h-2.5 w-full bg-gradient-to-r from-primary via-tertiary to-primary" />
 
             <div className="flex flex-col items-center px-8 py-9 text-center">
-              <TathastuBrandMark
+              <BrandMark
                 logo={restaurant.logo}
                 name={restaurant.name}
                 size="md"
@@ -259,7 +259,7 @@ export function QrCodeClient({ restaurant, serverOrigin }: QrCodeClientProps) {
               <div className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-primary/15 bg-white px-3 py-1">
                 <VegIndicator showLabel={false} size="sm" />
                 <span className="text-[11px] font-bold tracking-[0.12em] text-primary uppercase">
-                  Pure Veg
+                  Kitchen &amp; Cafe
                 </span>
               </div>
 

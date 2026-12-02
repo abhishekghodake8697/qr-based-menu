@@ -19,17 +19,17 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Tathastu - Pure Veg | Digital Menu",
-    template: "%s | Tathastu - Pure Veg",
+    default: "Punjabi's Kitchen and Cafe | Digital Menu",
+    template: "%s | Punjabi's Kitchen and Cafe",
   },
   description:
-    "Explore the curated pure vegetarian digital menu for Tathastu - Pure Veg.",
+    "Explore the curated digital menu for Punjabi's Kitchen and Cafe — handcrafted chai, coffee, wood-fired pizzas, burgers, and authentic Punjabi dishes.",
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#1B4332",
+  themeColor: "#4A1E19",
 };
 
 export default function RootLayout({

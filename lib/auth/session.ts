@@ -1,4 +1,4 @@
-export const ADMIN_SESSION_COOKIE = "tathastu_admin_session";
+export const ADMIN_SESSION_COOKIE = "pkc_admin_session";
 const SESSION_TTL_SECONDS = 60 * 60 * 24 * 7; // 7 days
 
 export interface AdminSessionPayload {
@@ -15,7 +15,7 @@ function getSigningSecret(): string | null {
   const password = process.env.ADMIN_PASSWORD;
   if (!username || !password) return null;
 
-  return `tathastu-session-v1::${username}::${password}`;
+  return `pkc-session-v1::${username}::${password}`;
 }
 
 function toBase64Url(bytes: Uint8Array): string {

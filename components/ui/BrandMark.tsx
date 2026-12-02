@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { resolveMediaSrc } from "@/lib/media";
 
-interface TathastuBrandMarkProps {
+interface BrandMarkProps {
   logo?: string;
   name?: string;
   size?: "sm" | "md" | "lg";
@@ -16,12 +16,12 @@ const SIZES = {
   lg: "h-20 w-20",
 };
 
-export function TathastuBrandMark({
+export function BrandMark({
   logo,
-  name = "Tathastu - Pure Veg",
+  name = "Punjabi's Kitchen and Cafe",
   size = "md",
   className = "",
-}: TathastuBrandMarkProps) {
+}: BrandMarkProps) {
   const [imgError, setImgError] = useState(false);
   const resolved = resolveMediaSrc(logo);
 
@@ -53,15 +53,21 @@ export function TathastuBrandMark({
             strokeDasharray="3 3"
           />
           <path
-            d="M32 14C26 22 22 28 22 35C22 41.075 26.477 46 32 46C37.523 46 42 41.075 42 35C42 28 38 22 32 14Z"
+            d="M21 29H40V37C40 42.523 35.523 47 30 47C24.477 47 21 42.523 21 37V29Z"
             fill="currentColor"
             fillOpacity="0.14"
             stroke="currentColor"
             strokeWidth="2"
           />
           <path
-            d="M32 20V46M32 32C28.5 30 26 27.5 24.5 24.5M32 36C35.5 34 38 31.5 39.5 28.5"
-            stroke="#C88A2B"
+            d="M40 31H43C45.209 31 47 32.791 47 35C47 37.209 45.209 39 43 39H40"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+          />
+          <path
+            d="M27 23C27 20.5 29 19.5 29 17M33 23C33 20.5 35 19.5 35 17"
+            stroke="#D9822B"
             strokeWidth="2"
             strokeLinecap="round"
           />
