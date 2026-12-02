@@ -265,6 +265,20 @@
       "image": "/food/gulab-jamun.jpg",
       "createdAt": "2026-12-01T10:30:00.000Z",
       "updatedAt": "2026-12-01T10:30:00.000Z"
+    },
+    {
+      "id": "item-mx6gwwuy-ck7y",
+      "name": "French Fires",
+      "description": "Hot and crispy french fries, a perfect partner to your meal.",
+      "price": 149,
+      "categoryId": "cafe-bites",
+      "type": "veg",
+      "isBestseller": true,
+      "isAvailable": true,
+      "isEnabled": true,
+      "image": "/food/french-fires-mx6gwrcw.png",
+      "createdAt": "2026-12-02T18:37:13.690Z",
+      "updatedAt": "2026-12-02T18:37:13.690Z"
     }
   ]
 }
