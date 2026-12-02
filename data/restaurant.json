@@ -1,12 +1,12 @@
 {
-  "name": "Tathastu - Pure Veg",
-  "description": "Rooted in culinary tradition, crafted with farm-fresh ingredients — an elevated pure vegetarian dining experience.",
+  "name": "Punjabi's Kitchen and Cafe",
+  "description": "Where bold Punjabi flavors meet cozy cafe warmth — steaming masala chai, freshly brewed coffee, stone-baked pizzas, loaded burgers, and authentic North Indian classics.",
   "logo": "/restaurant/logo.png",
   "address": "24 Heritage Garden Road, Green Park",
-  "phone": "+91 98765 43210",
-  "whatsapp": "+91 98765 43210",
-  "openingTime": "11:00 AM",
-  "closingTime": "11:00 PM",
+  "phone": "9422340080",
+  "whatsapp": "+91 9422340080",
+  "openingTime": "10:00 AM",
+  "closingTime": "11:30 PM",
   "googleMapsUrl": "",
   "instagramUrl": ""
 }
