@@ -67,7 +67,7 @@ export function BrandMark({
           />
           <path
             d="M27 23C27 20.5 29 19.5 29 17M33 23C33 20.5 35 19.5 35 17"
-            stroke="#D9822B"
+            stroke="var(--tertiary)"
             strokeWidth="2"
             strokeLinecap="round"
           />

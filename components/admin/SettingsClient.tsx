@@ -1,10 +1,12 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import {
   AlertCircle,
   CheckCircle2,
   Database,
+  Palette,
   RefreshCw,
   ShieldCheck,
 } from "lucide-react";
@@ -112,14 +114,24 @@ export function SettingsClient({
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="font-serif text-2xl font-bold text-primary sm:text-3xl">
-          System Settings
-        </h1>
-        <p className="mt-1 text-sm text-muted">
-          GitHub data storage diagnostics, cache refresh, and admin security
-          status.
-        </p>
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h1 className="font-serif text-2xl font-bold text-primary sm:text-3xl">
+            System Settings
+          </h1>
+          <p className="mt-1 text-sm text-muted">
+            GitHub data storage diagnostics, cache refresh, and admin security
+            status.
+          </p>
+        </div>
+
+        <Link
+          href="/admin/theme"
+          className="inline-flex h-10 shrink-0 items-center gap-2 rounded-xl border border-[var(--border)] bg-card px-4 text-xs font-semibold text-primary shadow-soft transition hover:bg-secondary"
+        >
+          <Palette className="h-4 w-4 text-tertiary" />
+          <span>Theme &amp; Color Picker</span>
+        </Link>
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">

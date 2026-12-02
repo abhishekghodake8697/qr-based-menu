@@ -32,7 +32,7 @@ export function RestaurantHeader({ restaurant }: RestaurantHeaderProps) {
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.45, ease: "easeOut" }}
-      className="relative overflow-hidden border-b border-[var(--border)] bg-gradient-to-b from-[#F3E7D6] via-[#FCF8F2] to-[#FCF8F2]"
+      className="relative overflow-hidden border-b border-[var(--border)] bg-gradient-to-b from-secondary via-background to-background"
     >
       {/* Subtle spiced-espresso & saffron border accent */}
       <div className="h-1.5 w-full bg-gradient-to-r from-primary via-tertiary to-primary" />

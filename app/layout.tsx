@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import { ToastProvider } from "@/components/ui/ToastProvider";
+import { getMenuBundle } from "@/lib/github/data";
+import { buildThemeStyleText, resolveTheme } from "@/lib/theme";
 import "./globals.css";
+
+export const dynamic = "force-dynamic";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -17,31 +21,49 @@ const plusJakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: "Punjabi's Kitchen and Cafe | Digital Menu",
-    template: "%s | Punjabi's Kitchen and Cafe",
-  },
-  description:
-    "Explore the curated digital menu for Punjabi's Kitchen and Cafe — handcrafted chai, coffee, wood-fired pizzas, burgers, and authentic Punjabi dishes.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const bundle = await getMenuBundle();
+  const name = bundle.restaurant.name || "Punjabi's Kitchen and Cafe";
+  return {
+    title: {
+      default: `${name} | Digital Menu`,
+      template: `%s | ${name}`,
+    },
+    description:
+      bundle.restaurant.description ||
+      `Explore the curated digital menu for ${name}.`,
+  };
+}
 
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  themeColor: "#4A1E19",
-};
+export async function generateViewport(): Promise<Viewport> {
+  const bundle = await getMenuBundle();
+  const theme = resolveTheme(bundle.restaurant.theme);
+  return {
+    width: "device-width",
+    initialScale: 1,
+    themeColor: theme.primaryColor,
+  };
+}
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const bundle = await getMenuBundle();
+  const themeCss = buildThemeStyleText(bundle.restaurant.theme);
+
   return (
     <html
       lang="en"
       className={`${playfair.variable} ${plusJakarta.variable}`}
     >
+      <head>
+        <style
+          id="site-theme-vars"
+          dangerouslySetInnerHTML={{ __html: themeCss }}
+        />
+      </head>
       <body className="min-h-screen bg-background text-foreground antialiased selection:bg-primary/15 selection:text-primary">
         <ToastProvider>{children}</ToastProvider>
       </body>

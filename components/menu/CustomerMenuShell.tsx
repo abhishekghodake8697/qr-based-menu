@@ -270,7 +270,7 @@ export function CustomerMenuShell({
               exit={{ opacity: 0, y: 24 }}
               transition={{ duration: 0.22 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-md overflow-hidden rounded-3xl border border-[var(--border)] bg-[#FCF8F2] shadow-elevated"
+              className="w-full max-w-md overflow-hidden rounded-3xl border border-[var(--border)] bg-background shadow-elevated"
             >
               <div className="flex items-center justify-between border-b border-[var(--border)] px-5 py-4">
                 <div>

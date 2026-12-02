@@ -35,7 +35,7 @@ export function MenuImage({
   if (!resolved || hasError) {
     return (
       <div
-        className={`flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-secondary via-[#F2E5D3] to-[#E6D3BA] text-primary/45 ${containerClassName}`}
+        className={`flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-secondary via-secondary/75 to-background text-primary/45 ${containerClassName}`}
       >
         <UtensilsCrossed className="h-8 w-8 stroke-[1.5]" />
         <span className="mt-1.5 text-[11px] font-medium tracking-wide uppercase">

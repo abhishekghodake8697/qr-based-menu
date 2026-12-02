@@ -1,4 +1,5 @@
-import type { Category, MenuItem, RestaurantInfo } from "@/types";
+import type { Category, MenuItem, RestaurantInfo, ThemeConfig } from "@/types";
+import { normalizeHexColor } from "@/lib/theme";
 
 export const MAX_IMAGE_SIZE_BYTES = 3.5 * 1024 * 1024; // 3.5 MB (safe inside Vercel 4.5 MB body limit)
 export const MAX_IMAGE_SIZE_LABEL = "3.5 MB";
@@ -214,6 +215,53 @@ export function validateRestaurantInput(
       closingTime,
       googleMapsUrl,
       instagramUrl,
+    },
+  };
+}
+
+export function validateThemeInput(
+  raw: unknown
+): ValidationResult<ThemeConfig> | ValidationFailure {
+  if (!raw || typeof raw !== "object") {
+    return { ok: false, error: "Invalid theme configuration payload." };
+  }
+
+  const body = raw as Record<string, unknown>;
+  const fieldErrors: Record<string, string> = {};
+
+  const primaryColor = normalizeHexColor(body.primaryColor);
+  const secondaryColor = normalizeHexColor(body.secondaryColor);
+  const accentColor = normalizeHexColor(body.accentColor);
+  const backgroundColor = normalizeHexColor(body.backgroundColor);
+
+  if (!primaryColor) {
+    fieldErrors.primaryColor = "Primary color must be a valid 6-digit hex code (e.g. #4A1E19).";
+  }
+  if (!secondaryColor) {
+    fieldErrors.secondaryColor = "Secondary color must be a valid 6-digit hex code (e.g. #F5EBDD).";
+  }
+  if (!accentColor) {
+    fieldErrors.accentColor = "Accent color must be a valid 6-digit hex code (e.g. #D9822B).";
+  }
+  if (!backgroundColor) {
+    fieldErrors.backgroundColor = "Background color must be a valid 6-digit hex code (e.g. #FCF8F2).";
+  }
+
+  if (Object.keys(fieldErrors).length > 0) {
+    return {
+      ok: false,
+      error: Object.values(fieldErrors)[0],
+      fieldErrors,
+    };
+  }
+
+  return {
+    ok: true,
+    data: {
+      primaryColor: primaryColor!,
+      secondaryColor: secondaryColor!,
+      accentColor: accentColor!,
+      backgroundColor: backgroundColor!,
     },
   };
 }

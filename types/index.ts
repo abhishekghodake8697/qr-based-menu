@@ -1,5 +1,12 @@
 export type FoodType = "veg";
 
+export interface ThemeConfig {
+  primaryColor: string;
+  secondaryColor: string;
+  accentColor: string;
+  backgroundColor: string;
+}
+
 export interface MenuItem {
   id: string;
   name: string;
@@ -32,6 +39,7 @@ export interface RestaurantInfo {
   closingTime: string;
   googleMapsUrl: string;
   instagramUrl: string;
+  theme?: ThemeConfig;
 }
 
 export interface MenuFile {

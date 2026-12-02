@@ -372,10 +372,12 @@ export function revalidateAllMenuData(): void {
   revalidateTag(CACHE_TAGS.menu);
   revalidateTag(CACHE_TAGS.categories);
   revalidateTag(CACHE_TAGS.restaurant);
+  revalidatePath("/", "layout");
   revalidatePath("/menu");
   revalidatePath("/admin");
   revalidatePath("/admin/menu");
   revalidatePath("/admin/categories");
   revalidatePath("/admin/restaurant");
+  revalidatePath("/admin/theme");
   revalidatePath("/admin/settings");
 }

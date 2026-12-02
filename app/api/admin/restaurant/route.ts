@@ -54,7 +54,10 @@ export async function PUT(request: NextRequest) {
         } else {
           previousLogoToClean = null;
         }
-        return validation.data;
+        return {
+          ...validation.data,
+          ...(current?.theme ? { theme: current.theme } : {}),
+        };
       },
       "chore(restaurant): update restaurant details"
     );

@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { AlertCircle, Save } from "lucide-react";
+import Link from "next/link";
+import { AlertCircle, Palette, Save } from "lucide-react";
 import type { RestaurantInfo } from "@/types";
 import { ImageUploadField } from "./ImageUploadField";
 import { useToast } from "@/components/ui/ToastProvider";
@@ -68,14 +69,24 @@ export function RestaurantSettingsClient({
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="font-serif text-2xl font-bold text-primary sm:text-3xl">
-          Restaurant Settings
-        </h1>
-        <p className="mt-1 text-sm text-muted">
-          Customize branding, contact links, and dining hours shown on the
-          customer menu.
-        </p>
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h1 className="font-serif text-2xl font-bold text-primary sm:text-3xl">
+            Restaurant Settings
+          </h1>
+          <p className="mt-1 text-sm text-muted">
+            Customize branding, contact links, and dining hours shown on the
+            customer menu.
+          </p>
+        </div>
+
+        <Link
+          href="/admin/theme"
+          className="inline-flex h-10 shrink-0 items-center gap-2 rounded-xl border border-[var(--border)] bg-card px-4 text-xs font-semibold text-primary shadow-soft transition hover:bg-secondary"
+        >
+          <Palette className="h-4 w-4 text-tertiary" />
+          <span>Customize Site Colors</span>
+        </Link>
       </div>
 
       <form

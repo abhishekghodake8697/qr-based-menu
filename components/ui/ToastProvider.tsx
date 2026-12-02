@@ -73,7 +73,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
           {toasts.map((item) => {
             const styles =
               item.variant === "success"
-                ? "border-primary/25 bg-[#FBF4EB] text-primary"
+                ? "border-primary/25 bg-secondary text-primary"
                 : item.variant === "error"
                   ? "border-[var(--danger)]/30 bg-[#FDF3F2] text-[#8E2A2A]"
                   : "border-[var(--border)] bg-white text-foreground";
