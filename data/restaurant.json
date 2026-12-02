@@ -8,5 +8,11 @@
   "openingTime": "10:00 AM",
   "closingTime": "11:30 PM",
   "googleMapsUrl": "",
-  "instagramUrl": ""
+  "instagramUrl": "",
+  "theme": {
+    "primaryColor": "#1F2937",
+    "secondaryColor": "#ECEFF3",
+    "accentColor": "#C26D2D",
+    "backgroundColor": "#F9FAFB"
+  }
 }
